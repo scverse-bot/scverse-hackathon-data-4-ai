@@ -1,6 +1,6 @@
 name: Feature request
 description: Propose a new feature for anndata-to-pytorch-dataloader
-labels: enhancement
+type: Enhancement
 body:
   - type: textarea
     id: description
